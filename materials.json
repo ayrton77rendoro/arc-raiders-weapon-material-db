@@ -1,0 +1,577 @@
+{
+  "datasetVersion": "2026-11-15",
+  "gamePatch": "2.4.1",
+  "snapshotSource": "djuvinall/arc-raiders-data",
+  "inputFiles": [
+    "items.json",
+    "recipes.json",
+    "workbenches.json",
+    "version.json"
+  ],
+  "ingestedFrom": {
+    "metaforge": "2026-11-06",
+    "raidtheory": "2a4abebb2486a633070f4e260058bcd5ad4511d6",
+    "wiki": "2026-11-06"
+  },
+  "databaseLanguage": "English",
+  "runtimeApi": false,
+  "count": 24,
+  "materials": [
+    {
+      "id": "advanced-mechanical-components",
+      "name": "Advanced Mechanical Components",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/f4c5d01a6dd5e4e637a8914dff7b43ed34507a105b829baed5960967461fab0d.png",
+      "category": "material-refined",
+      "rarity": "rare",
+      "craftStatus": "recipe-recorded",
+      "craftRecipes": [
+        {
+          "id": "advanced-mechanical-components-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "steel-spring",
+              "quantity": 2
+            },
+            {
+              "itemId": "mechanical-components",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "refiner",
+          "workbenchName": "Refiner",
+          "workbenchLevel": 2,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Advanced Mechanical Components",
+            "raidtheory": null
+          }
+        }
+      ],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "advanced-mechanical-components",
+        "wiki": "Advanced Mechanical Components",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "arc-alloy",
+      "name": "ARC Alloy",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/723c893493ea1799d08c5f706ba6ffef500ac6f7dfd3778df811ee91600bb1a4.png",
+      "category": "material-topside",
+      "rarity": "uncommon",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "arc-alloy",
+        "wiki": "ARC Alloy",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "arc-motion-core",
+      "name": "ARC Motion Core",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/3b35aebb2f26fd1ff84ff9673e506fe65bc026bc1fedd043aee649c7a5f3c6c3.png",
+      "category": "material-topside",
+      "rarity": "rare",
+      "craftStatus": "recipe-recorded",
+      "craftRecipes": [
+        {
+          "id": "arc-motion-core-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "arc-alloy",
+              "quantity": 8
+            }
+          ],
+          "workbenchId": "refiner",
+          "workbenchName": "Refiner",
+          "workbenchLevel": 2,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "ARC Motion Core",
+            "raidtheory": null
+          }
+        }
+      ],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "arc-motion-core",
+        "wiki": "ARC Motion Core",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "canister",
+      "name": "Canister",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/3557f8df65100a60256da73aa4a055021f0009c095193de95802267a7eaf2dd8.png",
+      "category": "material-topside",
+      "rarity": "uncommon",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "canister",
+        "wiki": "Canister",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "complex-gun-parts",
+      "name": "Complex Gun Parts",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/f89ec15fe5f8d48de02a92dd5cccc8537281af9eaa1e75740c4238be64978965.png",
+      "category": "material-topside",
+      "rarity": "epic",
+      "craftStatus": "recipe-recorded",
+      "craftRecipes": [
+        {
+          "id": "complex-gun-parts-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "light-gun-parts",
+              "quantity": 2
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "refiner",
+          "workbenchName": "Refiner",
+          "workbenchLevel": 3,
+          "blueprintRequired": true,
+          "blueprintItemId": "complex-gun-parts-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Complex Gun Parts",
+            "raidtheory": null
+          }
+        }
+      ],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "complex-gun-parts",
+        "wiki": "Complex Gun Parts",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "exodus-modules",
+      "name": "Exodus Modules",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/07b7aa8f75375f582296702085751a2a164090aa994b4ec7ca083807cb13146b.png",
+      "category": "material-topside",
+      "rarity": "epic",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "exodus-modules",
+        "wiki": "Exodus Modules",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "hand-drill",
+      "name": "Hand Drill",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20261007/f95fe51b4fc965a918453aee5846dfbc26e83903998dfe9c7574b0081ca24657.png",
+      "category": "material-topside",
+      "rarity": "rare",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "hand-drill",
+        "wiki": "Hand Drill",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "heavy-gun-parts",
+      "name": "Heavy Gun Parts",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/f2ede9fe29a567c0a343d6ada527f6e925ef2543920a4a750cc06fc2dd0bbb7d.png",
+      "category": "material-topside",
+      "rarity": "rare",
+      "craftStatus": "recipe-recorded",
+      "craftRecipes": [
+        {
+          "id": "heavy-gun-parts-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 4
+            }
+          ],
+          "workbenchId": "refiner",
+          "workbenchName": "Refiner",
+          "workbenchLevel": 2,
+          "blueprintRequired": true,
+          "blueprintItemId": "heavy-gun-parts-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Heavy Gun Parts",
+            "raidtheory": null
+          }
+        }
+      ],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "heavy-gun-parts",
+        "wiki": "Heavy Gun Parts",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "light-gun-parts",
+      "name": "Light Gun Parts",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/1be7419fdc6f633471990d0feb957b7c40be01df270060177ca42724a03669d8.png",
+      "category": "material-topside",
+      "rarity": "rare",
+      "craftStatus": "recipe-recorded",
+      "craftRecipes": [
+        {
+          "id": "light-gun-parts-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 4
+            }
+          ],
+          "workbenchId": "refiner",
+          "workbenchName": "Refiner",
+          "workbenchLevel": 2,
+          "blueprintRequired": true,
+          "blueprintItemId": "light-gun-parts-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Light Gun Parts",
+            "raidtheory": null
+          }
+        }
+      ],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "light-gun-parts",
+        "wiki": "Light Gun Parts",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "magnet",
+      "name": "Magnet",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/edb7bb27d21a8ef8bf4fd5cf08c913f86def24ee0249b809c4fd06d7a392bb9b.png",
+      "category": "material-topside",
+      "rarity": "uncommon",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "magnet",
+        "wiki": "Magnet",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "magnetic-accelerator",
+      "name": "Magnetic Accelerator",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/8a136a7596eb18e81f844b64438f59f51ea505f4f49963c48f6b80d11a232816.png",
+      "category": "material-refined",
+      "rarity": "epic",
+      "craftStatus": "recipe-recorded",
+      "craftRecipes": [
+        {
+          "id": "magnetic-accelerator-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "arc-motion-core",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "refiner",
+          "workbenchName": "Refiner",
+          "workbenchLevel": 3,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Magnetic Accelerator",
+            "raidtheory": null
+          }
+        }
+      ],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "magnetic-accelerator",
+        "wiki": "Magnetic Accelerator",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "matriarch-reactor",
+      "name": "Matriarch Reactor",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/a7622580bfda74425e46b8f36c42cf416f366641ae583c8157f404ff5b697a13.png",
+      "category": "recyclable",
+      "rarity": "legendary",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "matriarch-reactor",
+        "wiki": "Matriarch Reactor",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "mechanical-components",
+      "name": "Mechanical Components",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/0f11ed5d54dcb6a2bac6f5dc99ba5a061e7e50424bfc1a22372f5245d4ec139b.png",
+      "category": "material-refined",
+      "rarity": "uncommon",
+      "craftStatus": "recipe-recorded",
+      "craftRecipes": [
+        {
+          "id": "mechanical-components-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 7
+            },
+            {
+              "itemId": "rubber-parts",
+              "quantity": 3
+            }
+          ],
+          "workbenchId": "refiner",
+          "workbenchName": "Refiner",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Mechanical Components",
+            "raidtheory": null
+          }
+        }
+      ],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "mechanical-components",
+        "wiki": "Mechanical Components",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "medium-gun-parts",
+      "name": "Medium Gun Parts",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/40186d5a2191a5a8c06242c8a8465a03abe3133ab1c12739beeaa2be79e870b7.png",
+      "category": "material-topside",
+      "rarity": "rare",
+      "craftStatus": "recipe-recorded",
+      "craftRecipes": [
+        {
+          "id": "medium-gun-parts-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 4
+            }
+          ],
+          "workbenchId": "refiner",
+          "workbenchName": "Refiner",
+          "workbenchLevel": 2,
+          "blueprintRequired": true,
+          "blueprintItemId": "medium-gun-parts-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Medium Gun Parts",
+            "raidtheory": null
+          }
+        }
+      ],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "medium-gun-parts",
+        "wiki": "Medium Gun Parts",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "metal-parts",
+      "name": "Metal Parts",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/5f3d81d62f671bc094dc3b5ac755f60d2c7ff6fbd38ebfe0ab71d626d846729c.png",
+      "category": "material-basic",
+      "rarity": "common",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "metal-parts",
+        "wiki": "Metal Parts",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "oil",
+      "name": "Oil",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/8ee49b53aaa79db3dcf6ab8e1519cc6acb568d53ae2ed2ded72d5c22c8d5f1fb.png",
+      "category": "material-topside",
+      "rarity": "uncommon",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "oil",
+        "wiki": "Oil",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "plastic-parts",
+      "name": "Plastic Parts",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/4facc9621fdccd02acc6392913e867255a1298205e9a8044a0fdd5845de80f20.png",
+      "category": "material-basic",
+      "rarity": "common",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "plastic-parts",
+        "wiki": "Plastic Parts",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "queen-reactor",
+      "name": "Queen Reactor",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/12928d56bcbb13e33eade0536af129c71b37106a675bf4c21009285678258c20.png",
+      "category": "recyclable",
+      "rarity": "legendary",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "queen-reactor",
+        "wiki": "Queen Reactor",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "rubber-parts",
+      "name": "Rubber Parts",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/8560eed2938815f0aeabe44fe98b5c10170cc8b0bcf99a70eec6eeb43022caa9.png",
+      "category": "material-basic",
+      "rarity": "common",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "rubber-parts-recipe",
+        "wiki": "Rubber Parts",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "shredder-gyro",
+      "name": "Shredder Gyro",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/4dc7cbacfbd920fc70debe34ff04a1c0b1c0ca3777bb34a56a440d0579043a76.png",
+      "category": "recyclable",
+      "rarity": "rare",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "shredder-gyro",
+        "wiki": "Shredder Gyro",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "simple-gun-parts",
+      "name": "Simple Gun Parts",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/d7863422618bbbe86222bca6b7bc32617122229625025fca48017a29e770ec6c.png",
+      "category": "material-topside",
+      "rarity": "uncommon",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "simple-gun-parts",
+        "wiki": "Simple Gun Parts",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "steel-spring",
+      "name": "Steel Spring",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/96c07fa1c6e5e42b342a54f86f3258cf69c1d5c3f27bf49ccc79d511fccc38bf.png",
+      "category": "material-topside",
+      "rarity": "uncommon",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "spring",
+        "wiki": "Steel Spring",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "vaporizer-regulator",
+      "name": "Vaporizer Regulator",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/89bba9cb47ff404446892a8a51efbd7d59340a6f46cc2ad274afd630f1747e50.png",
+      "category": "recyclable",
+      "rarity": "epic",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "vaporizer-regulator",
+        "wiki": "Vaporizer Regulator",
+        "raidtheory": null
+      }
+    },
+    {
+      "id": "wires",
+      "name": "Wires",
+      "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/01e737231d5f4ed624d3883ea45234b0a75756a52bd1d0eb49c22b7f439aabbc.png",
+      "category": "material-topside",
+      "rarity": "uncommon",
+      "craftStatus": "no-craft-recipe-recorded",
+      "craftRecipes": [],
+      "source": "api",
+      "sourceRefs": {
+        "metaforge": "wires-recipe",
+        "wiki": "Wires",
+        "raidtheory": null
+      }
+    }
+  ]
+}

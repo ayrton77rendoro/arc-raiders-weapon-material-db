@@ -1,0 +1,3109 @@
+{
+  "datasetVersion": "2026-11-15",
+  "gamePatch": "2.4.1",
+  "snapshotSource": "djuvinall/arc-raiders-data",
+  "inputFiles": [
+    "items.json",
+    "recipes.json",
+    "workbenches.json",
+    "version.json"
+  ],
+  "ingestedFrom": {
+    "metaforge": "2026-11-06",
+    "raidtheory": "2a4abebb2486a633070f4e260058bcd5ad4511d6",
+    "wiki": "2026-11-06"
+  },
+  "databaseLanguage": "English",
+  "runtimeApi": false,
+  "count": 26,
+  "weapons": [
+    {
+      "id": "anvil",
+      "name": "Anvil",
+      "weaponType": "Hand Cannon",
+      "rarity": "rare",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "anvil-i",
+          "itemName": "Anvil I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/a6f5ae7dd4f8bb866752445dad31655a1d934feb2aa2cd106c2ff8b9d70d10e1.png",
+          "recipeId": "anvil-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 3
+            },
+            {
+              "itemId": "hand-drill",
+              "quantity": 3
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 2,
+          "blueprintRequired": true,
+          "blueprintItemId": "anvil-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Anvil",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "anvil-ii",
+          "itemName": "Anvil II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/1b66f01227d5480212a81d6d7ef0d11cf0f6ee580668b87f6bb46557d4f749b9.png",
+          "recipeId": "anvil-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 3
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Anvil",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "anvil-iii",
+          "itemName": "Anvil III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/f9100304f28f764bd3cda141058f2304e836eade07083139c364e449446beb4d.png",
+          "recipeId": "anvil-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Anvil",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "anvil-iv",
+          "itemName": "Anvil IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/3704776b8a4dc4cb2015920d5f66a8820cca8c7f5b04744875d15989559a139c.png",
+          "recipeId": "anvil-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Anvil",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "aphelion-rifle",
+      "name": "Aphelion Rifle",
+      "weaponType": "Battle Rifle",
+      "rarity": "legendary",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "aphelion-rifle",
+          "itemName": "Aphelion Rifle",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/c1c59f3cf0cd556bd66aeacc32db364e8db92fc8da6986f5f4fd60c1a3476ec2.png",
+          "recipeId": "aphelion-rifle-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "magnetic-accelerator",
+              "quantity": 3
+            },
+            {
+              "itemId": "complex-gun-parts",
+              "quantity": 3
+            },
+            {
+              "itemId": "matriarch-reactor",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 3,
+          "blueprintRequired": true,
+          "blueprintItemId": "aphelion-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Aphelion",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 1,
+        "withRecipes": 1,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "arpeggio",
+      "name": "Arpeggio",
+      "weaponType": "Assault Rifle",
+      "rarity": "uncommon",
+      "blueprintRequired": false,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "arpeggio-i",
+          "itemName": "Arpeggio I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/dc3c4f9e8305eb41d5048c817029995c8197586441640c96f006e206f2ac95f2.png",
+          "recipeId": "arpeggio-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 6
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 6
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 2,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Arpeggio",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "arpeggio-ii",
+          "itemName": "Arpeggio II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/199dc9d6e022302347230f59bf284ca857e0c9e3bba3c9fc6143ad85cda701c9.png",
+          "recipeId": "arpeggio-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 4
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Arpeggio",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "arpeggio-iii",
+          "itemName": "Arpeggio III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/da2ded1cd25bd144c6d0a2a378cacb7a563bb13f244a8d20d179b4bd1cb25b7c.png",
+          "recipeId": "arpeggio-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 5
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Arpeggio",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "arpeggio-iv",
+          "itemName": "Arpeggio IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/4d99bdc3739b2370881e52927e494ea43c82bc1cc6d8e4689b4fb37525ee22f4.png",
+          "recipeId": "arpeggio-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 5
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Arpeggio",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "bantam",
+      "name": "Bantam",
+      "weaponType": "Hand Cannon",
+      "rarity": "uncommon",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "bantam-i",
+          "itemName": "Bantam I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20261007/409af2360aa05662035a9cb36b28108455a57ae41ac6c906f6c4ddcd9772c2bc.png",
+          "recipeId": "bantam-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 4
+            },
+            {
+              "itemId": "mechanical-components",
+              "quantity": 4
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": true,
+          "blueprintItemId": "bantam-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Bantam",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "bantam-ii",
+          "itemName": "Bantam II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20261007/409af2360aa05662035a9cb36b28108455a57ae41ac6c906f6c4ddcd9772c2bc.png",
+          "recipeId": "bantam-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 3
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Bantam",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "bantam-iii",
+          "itemName": "Bantam III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20261007/409af2360aa05662035a9cb36b28108455a57ae41ac6c906f6c4ddcd9772c2bc.png",
+          "recipeId": "bantam-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 3
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Bantam",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "bantam-iv",
+          "itemName": "Bantam IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20261007/409af2360aa05662035a9cb36b28108455a57ae41ac6c906f6c4ddcd9772c2bc.png",
+          "recipeId": "bantam-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 4
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Bantam",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "bettina",
+      "name": "Bettina",
+      "weaponType": "Assault Rifle",
+      "rarity": "epic",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "bettina-i",
+          "itemName": "Bettina I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/06d8b439ec8641b72149d65110cb898fd16164349ed124f14c9391810d56e526.png",
+          "recipeId": "bettina-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 3
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 3
+            },
+            {
+              "itemId": "canister",
+              "quantity": 3
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 3,
+          "blueprintRequired": true,
+          "blueprintItemId": "bettina-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Bettina",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "bettina-ii",
+          "itemName": "Bettina II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/4fc672f8fcabc4876595f038a506fe0050a8eac240f625f1f6e8d382d9623d17.png",
+          "recipeId": "bettina-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Bettina",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "bettina-iii",
+          "itemName": "Bettina III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/bf0398d3b57367e6d6b0412bb9874c8e6817e1b6f73ab37c67832e060d43bac7.png",
+          "recipeId": "bettina-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Bettina",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "bettina-iv",
+          "itemName": "Bettina IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/ddcf8d89363364a27691ae405658c22d582ae155a1c7b3f256e762cdbcff594e.png",
+          "recipeId": "bettina-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Bettina",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "bobcat",
+      "name": "Bobcat",
+      "weaponType": "SMG",
+      "rarity": "epic",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "bobcat-i",
+          "itemName": "Bobcat I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/234ed5bfd984b29d6c08c0bd3290a9ef862ad0b1b97e9c8d8b145c7d4c43d2bb.png",
+          "recipeId": "bobcat-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "magnetic-accelerator",
+              "quantity": 1
+            },
+            {
+              "itemId": "light-gun-parts",
+              "quantity": 3
+            },
+            {
+              "itemId": "exodus-modules",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 3,
+          "blueprintRequired": true,
+          "blueprintItemId": "bobcat-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Bobcat",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "bobcat-ii",
+          "itemName": "Bobcat II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/3ec89eff99acc08c759962a9303bfd9340b965087b2e6b841129eaf3e8040020.png",
+          "recipeId": "bobcat-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "light-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Bobcat",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "bobcat-iii",
+          "itemName": "Bobcat III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/f570bcfde11008e72746eb29edaf7b8aa07b75b5f7fada83fac208e7e714fd58.png",
+          "recipeId": "bobcat-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "light-gun-parts",
+              "quantity": 3
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Bobcat",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "bobcat-iv",
+          "itemName": "Bobcat IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/41effd20b3bd61678406ac46591c9acc12c5da364234150d1a6a334f46e57545.png",
+          "recipeId": "bobcat-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "light-gun-parts",
+              "quantity": 3
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Bobcat",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "burletta",
+      "name": "Burletta",
+      "weaponType": "Pistol",
+      "rarity": "uncommon",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "burletta-i",
+          "itemName": "Burletta I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/9ecca70d1bb2420829cdcf6cc7a868dc14b70c1217ae689863f5b3a9adaf35f2.png",
+          "recipeId": "burletta-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 3
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 3
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": true,
+          "blueprintItemId": "burletta-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Burletta",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "burletta-ii",
+          "itemName": "Burletta II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/a43d83d9cda922ebaecc2ba8d236893d868562bfe451aacad5e56ec3393bd71f.png",
+          "recipeId": "burletta-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 3
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Burletta",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "burletta-iii",
+          "itemName": "Burletta III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/c4628ed26c28ea339b0c10eb1bc6133a81115c04f3bac2dbbb3019b8857e705e.png",
+          "recipeId": "burletta-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 3
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Burletta",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "burletta-iv",
+          "itemName": "Burletta IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/c0e172074a67c9875f63bf6a6baccf630f2c62aec4d4ef9828118bcf131acf0d.png",
+          "recipeId": "burletta-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 4
+            },
+            {
+              "itemId": "light-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Burletta",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "canto",
+      "name": "Canto",
+      "weaponType": "SMG",
+      "rarity": "rare",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "canto-i",
+          "itemName": "Canto I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/98ca26be2da12d290d00b451ed6b738581335d77b2a36d9ba3317c160923c331.png",
+          "recipeId": "canto-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "magnet",
+              "quantity": 5
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 3
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 3,
+          "blueprintRequired": true,
+          "blueprintItemId": "canto-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Canto",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "canto-ii",
+          "itemName": "Canto II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/9154faffe59797e1a50af6df972c0b7d32b7c5b0629e8e132bb44208d3f8c26c.png",
+          "recipeId": "canto-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Canto",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "canto-iii",
+          "itemName": "Canto III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/c9f9505f466450f059a27c4bb9b01bc7b7aa97d0d2a5f5471559e2d5eeaf4adb.png",
+          "recipeId": "canto-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Canto",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "canto-iv",
+          "itemName": "Canto IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/42a6c1ed0ab176fa58e04a8060d35ca8e5db52606399ab3dafe3947c4db1fc46.png",
+          "recipeId": "canto-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Canto",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "dolabra",
+      "name": "Dolabra",
+      "weaponType": "Shotgun",
+      "rarity": "legendary",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "dolabra",
+          "itemName": "Dolabra",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/b2827c8b5214e825d552056b77e93b6b40302868e25d51fe4273af47ce8ee399.png",
+          "recipeId": "dolabra-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "shredder-gyro",
+              "quantity": 3
+            },
+            {
+              "itemId": "magnetic-accelerator",
+              "quantity": 3
+            },
+            {
+              "itemId": "vaporizer-regulator",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 3,
+          "blueprintRequired": true,
+          "blueprintItemId": "dolabra-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Dolabra",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 1,
+        "withRecipes": 1,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "equalizer",
+      "name": "Equalizer",
+      "weaponType": "Special",
+      "rarity": "legendary",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "equalizer",
+          "itemName": "Equalizer",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/b3f9cde8f883d8f923d0c6ae110f44e74dfe5ca1bcdb5dd50f7b95a5d20c4334.png",
+          "recipeId": "equalizer-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "magnetic-accelerator",
+              "quantity": 3
+            },
+            {
+              "itemId": "complex-gun-parts",
+              "quantity": 3
+            },
+            {
+              "itemId": "queen-reactor",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 3,
+          "blueprintRequired": true,
+          "blueprintItemId": "equalizer-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Equalizer",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 1,
+        "withRecipes": 1,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "ferro",
+      "name": "Ferro",
+      "weaponType": "Battle Rifle",
+      "rarity": "common",
+      "blueprintRequired": false,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "ferro-i",
+          "itemName": "Ferro I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/fe769a6a4d3138fc4ab1cd5dbc9d8894b1f0f7cbfd117d27243d60f4dd251ab5.png",
+          "recipeId": "ferro-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 5
+            },
+            {
+              "itemId": "rubber-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Ferro",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "ferro-ii",
+          "itemName": "Ferro II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/45417a77ca2997284bf521ac04db54d47571f22fab1fa1a8b702fa1daf31f393.png",
+          "recipeId": "ferro-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 7
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Ferro",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "ferro-iii",
+          "itemName": "Ferro III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/566ad8fa229d4f158fa872dc1ee56680fedfc1b1a6da597d38aacd01e261a721.png",
+          "recipeId": "ferro-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 9
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Ferro",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "ferro-iv",
+          "itemName": "Ferro IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/f8c37d51249cd6148302ed9b04b05ec5e5fdba9f32445e48d0c906650a6ff2c6.png",
+          "recipeId": "ferro-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Ferro",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "hairpin",
+      "name": "Hairpin",
+      "weaponType": "Pistol",
+      "rarity": "common",
+      "blueprintRequired": false,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "hairpin-i",
+          "itemName": "Hairpin I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/5a865fad284b381230c7f98be198e94a0ba848ea049477316947eb52164bd22b.png",
+          "recipeId": "hairpin-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 2
+            },
+            {
+              "itemId": "plastic-parts",
+              "quantity": 5
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Hairpin",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "hairpin-ii",
+          "itemName": "Hairpin II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/aff0dabc783392f9ca70978e7ca8f97159ec6e770d871717e0b3c1ac203a4fae.png",
+          "recipeId": "hairpin-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 8
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Hairpin",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "hairpin-iii",
+          "itemName": "Hairpin III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/172e360628db9145ac72354a0996044ab0c92603718d134852841e72440b52df.png",
+          "recipeId": "hairpin-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 9
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Hairpin",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "hairpin-iv",
+          "itemName": "Hairpin IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/7259afc7d41cfdd53629b8317fc19ee7da81a0c905ec362185f5a63806d78e21.png",
+          "recipeId": "hairpin-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Hairpin",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "hullcracker",
+      "name": "Hullcracker",
+      "weaponType": "Special",
+      "rarity": "epic",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "hullcracker-i",
+          "itemName": "Hullcracker I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/bb34cb6de72f17249fa398720b89d5cdcdce713cc258b24f5bb88cc315908418.png",
+          "recipeId": "hullcracker-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "magnetic-accelerator",
+              "quantity": 1
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 3
+            },
+            {
+              "itemId": "exodus-modules",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 3,
+          "blueprintRequired": true,
+          "blueprintItemId": "hullcracker-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Hullcracker",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "hullcracker-ii",
+          "itemName": "Hullcracker II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/5ce13cda08706c8280e8357967706a5f89a550bf2e228e1922e6f8a6d311a8a0.png",
+          "recipeId": "hullcracker-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Hullcracker",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "hullcracker-iii",
+          "itemName": "Hullcracker III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/0c1410844f060d768cf60052c4b3b46f7346d1a69d67f10b04aac87ee9192a09.png",
+          "recipeId": "hullcracker-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Hullcracker",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "hullcracker-iv",
+          "itemName": "Hullcracker IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/20edc278e9aadf2e7dce33b48c83e8363806a4db80fac7fd6eb35841cb27dc26.png",
+          "recipeId": "hullcracker-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 3
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Hullcracker",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "il-toro",
+      "name": "Il Toro",
+      "weaponType": "Shotgun",
+      "rarity": "uncommon",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "il-toro-i",
+          "itemName": "Il Toro I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/07b56ac03f97e123f766b771a6757aa30d66fd7517af99130accf95d63414ec6.png",
+          "recipeId": "il-toro-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 5
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 6
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": true,
+          "blueprintItemId": "il-toro-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Il Toro",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "il-toro-ii",
+          "itemName": "Il Toro II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/4191bbf661b13ea1a486c5c7d3486588e02b5eef74f96289266f3c6ce0d0f07a.png",
+          "recipeId": "il-toro-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 3
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Il Toro",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "il-toro-iii",
+          "itemName": "Il Toro III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/fe67a9c4d84db8e4038ad2e2b308ff09dffe58d03f882d2d21212c1083431561.png",
+          "recipeId": "il-toro-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 4
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Il Toro",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "il-toro-iv",
+          "itemName": "Il Toro IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/350c1e590b8560ef5ebcff48d7cdc6039b09b8ecd0a94bf96701cfd5c18bd8fc.png",
+          "recipeId": "il-toro-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 4
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Il Toro",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "weaponType": "Sniper Rifle",
+      "rarity": "legendary",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "jupiter",
+          "itemName": "Jupiter",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/2d362cc57d7afab8806b349868e6ebababf0066c4ced7accdea5cafde1b273ea.png",
+          "recipeId": "jupiter-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "magnetic-accelerator",
+              "quantity": 3
+            },
+            {
+              "itemId": "complex-gun-parts",
+              "quantity": 3
+            },
+            {
+              "itemId": "queen-reactor",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 3,
+          "blueprintRequired": true,
+          "blueprintItemId": "jupiter-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Jupiter",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 1,
+        "withRecipes": 1,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "kettle",
+      "name": "Kettle",
+      "weaponType": "Assault Rifle",
+      "rarity": "common",
+      "blueprintRequired": false,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "kettle-i",
+          "itemName": "Kettle I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/6eb605bf6b6e2c4fd69593aca5a520936c86f23c5a72ea71e29567650aef9823.png",
+          "recipeId": "kettle-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 6
+            },
+            {
+              "itemId": "rubber-parts",
+              "quantity": 8
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Kettle",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "kettle-ii",
+          "itemName": "Kettle II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/5c97afc5ff3ece75d199abffbffa7f717f24fc73ab225d89d6361f4927fade4a.png",
+          "recipeId": "kettle-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 8
+            },
+            {
+              "itemId": "plastic-parts",
+              "quantity": 10
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Kettle",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "kettle-iii",
+          "itemName": "Kettle III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/b6cfcba7bc060cccddc89b48bee4f0862dd02e8739e8c233f1bb19b3407789e6.png",
+          "recipeId": "kettle-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 10
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Kettle",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "kettle-iv",
+          "itemName": "Kettle IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/d1ff05211c7340f80d117fe23ca1007e69db2f3ac45b0a369cb8b792e99820d9.png",
+          "recipeId": "kettle-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 3
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Kettle",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "osprey",
+      "name": "Osprey",
+      "weaponType": "Sniper Rifle",
+      "rarity": "rare",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "osprey-i",
+          "itemName": "Osprey I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/49875185a4588aee78100ca9c47e525183ed257ca1b4d988efc2f649e5f62e82.png",
+          "recipeId": "osprey-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 3
+            },
+            {
+              "itemId": "wires",
+              "quantity": 7
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 2,
+          "blueprintRequired": true,
+          "blueprintItemId": "osprey-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Osprey",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "osprey-ii",
+          "itemName": "Osprey II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/1526425e96fd0e27b357d650a34f5fed35838df311e5f833a78dba9e4e8b40a5.png",
+          "recipeId": "osprey-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Osprey",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "osprey-iii",
+          "itemName": "Osprey III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/30a3212ed46b499c4164bf32abced01d87d597d7c7d5b0a2660c7f2a0fada6b3.png",
+          "recipeId": "osprey-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Osprey",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "osprey-iv",
+          "itemName": "Osprey IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/5ba3f710e3606684774255f88e4c7f868a917fa89667cb794d03d2f7c8a75456.png",
+          "recipeId": "osprey-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Osprey",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "rascal",
+      "name": "Rascal",
+      "weaponType": "Special",
+      "rarity": "rare",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "rascal",
+          "itemName": "Rascal",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/0aabb8da784330210cdc35fd3e081f52e12790eb6ebfb2a1ddd1c94ff7e315fe.png",
+          "recipeId": "rascal-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 3
+            },
+            {
+              "itemId": "canister",
+              "quantity": 5
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 2,
+          "blueprintRequired": true,
+          "blueprintItemId": "rascal-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Rascal",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "rascal-ii",
+          "itemName": "Rascal II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/3422d23cc6f38fd737ab78969b10c6416c0b6df8a6083b06561b664fcb00ee8d.png",
+          "recipeId": "rascal-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Rascal",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "rascal-iii",
+          "itemName": "Rascal III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/557e14c3ffcbf9c088c90bad2032043aea51707d1ecb1a312018107da400adcc.png",
+          "recipeId": "rascal-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Rascal",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "rascal-iv",
+          "itemName": "Rascal IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/fb8618cb89062279b94d8ce154df2f474d8abc882c8781989f1b17724e8a91c2.png",
+          "recipeId": "rascal-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Rascal",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "rattler",
+      "name": "Rattler",
+      "weaponType": "Assault Rifle",
+      "rarity": "common",
+      "blueprintRequired": false,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "rattler-i",
+          "itemName": "Rattler I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/5a37f4b6b837f6d209a911e1fca050ec11e41b0da36830aac458e7a98443746d.png",
+          "recipeId": "rattler-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 16
+            },
+            {
+              "itemId": "rubber-parts",
+              "quantity": 12
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Rattler",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "rattler-ii",
+          "itemName": "Rattler II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/d317992beb2ad1ad66efb94480a1bbb9c85654a2fb389901ac9ca6c4070758e7.png",
+          "recipeId": "rattler-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 10
+            },
+            {
+              "itemId": "rubber-parts",
+              "quantity": 10
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Rattler",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "rattler-iii",
+          "itemName": "Rattler III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/4dc8f4476f93fa84a22eefaf6f468f0acbd7fa4a416390f767e6de703340c152.png",
+          "recipeId": "rattler-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 3
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Rattler",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "rattler-iv",
+          "itemName": "Rattler IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/6ef9806da320275dfb0c19a89072a11b459f4baf58cc54bbb3445ddd9e8e8c9f.png",
+          "recipeId": "rattler-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 3
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Rattler",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "renegade",
+      "name": "Renegade",
+      "weaponType": "Battle Rifle",
+      "rarity": "rare",
+      "blueprintRequired": false,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "renegade-i",
+          "itemName": "Renegade I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/b5e14eb05a013525e57114ccaf7e1d0a0248b10eec866e36965df7376350a7eb.png",
+          "recipeId": "renegade-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 3
+            },
+            {
+              "itemId": "oil",
+              "quantity": 5
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 3,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Renegade",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "renegade-ii",
+          "itemName": "Renegade II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/2b166a4f1beab77b3799534a68722f10dcc5e8fac5312bb172370068ac93d4e5.png",
+          "recipeId": "renegade-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Renegade",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "renegade-iii",
+          "itemName": "Renegade III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/54725e7abe56c051fad98a155f473ecdb4bae98889b2be6e17a7bc09349df9d3.png",
+          "recipeId": "renegade-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Renegade",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "renegade-iv",
+          "itemName": "Renegade IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/61108ee7390185135a25e5bd30244f5917ba69177616d561e743c991c41c1b03.png",
+          "recipeId": "renegade-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Renegade",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "stiletto",
+      "name": "Stiletto",
+      "weaponType": "Battle Rifle",
+      "rarity": "uncommon",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "stiletto-i",
+          "itemName": "Stiletto I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20261007/0891b5311e82585b17e35964b36e500d9f877c504d242decc0b51132a1e6cde3.png",
+          "recipeId": "stiletto-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 4
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 4
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": true,
+          "blueprintItemId": "stiletto-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Stiletto",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "stiletto-ii",
+          "itemName": "Stiletto II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20261007/0891b5311e82585b17e35964b36e500d9f877c504d242decc0b51132a1e6cde3.png",
+          "recipeId": "stiletto-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 3
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Stiletto",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "stiletto-iii",
+          "itemName": "Stiletto III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20261007/0891b5311e82585b17e35964b36e500d9f877c504d242decc0b51132a1e6cde3.png",
+          "recipeId": "stiletto-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 3
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Stiletto",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "stiletto-iv",
+          "itemName": "Stiletto IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20261007/0891b5311e82585b17e35964b36e500d9f877c504d242decc0b51132a1e6cde3.png",
+          "recipeId": "stiletto-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 4
+            },
+            {
+              "itemId": "light-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Stiletto",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "stitcher",
+      "name": "Stitcher",
+      "weaponType": "SMG",
+      "rarity": "common",
+      "blueprintRequired": false,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "stitcher-i",
+          "itemName": "Stitcher I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/f3426ccf14570cd8823771e669ad08dc3650e4464b51bf4a6071d6a1f3a2fada.png",
+          "recipeId": "stitcher-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 8
+            },
+            {
+              "itemId": "rubber-parts",
+              "quantity": 4
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Stitcher",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "stitcher-ii",
+          "itemName": "Stitcher II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/886d6f5b235b674b1e595d6c15b841b9c3dd2ffaa94700e6eac9300541b16545.png",
+          "recipeId": "stitcher-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 8
+            },
+            {
+              "itemId": "rubber-parts",
+              "quantity": 12
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Stitcher",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "stitcher-iii",
+          "itemName": "Stitcher III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/96e76d4ce4f63a8b20b523104d335dd8a3298e5f999a3149c12bf64acd424f80.png",
+          "recipeId": "stitcher-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "metal-parts",
+              "quantity": 10
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Stitcher",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "stitcher-iv",
+          "itemName": "Stitcher IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/6974ef8a609ec37b34793e3d97e5f4f7aab184ad0dbabb2bb265e2561363d1d1.png",
+          "recipeId": "stitcher-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "mechanical-components",
+              "quantity": 3
+            },
+            {
+              "itemId": "simple-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Stitcher",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "tempest",
+      "name": "Tempest",
+      "weaponType": "Assault Rifle",
+      "rarity": "epic",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "tempest-i",
+          "itemName": "Tempest I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/51f180b2f6cb06bd5fca1aafb988e065a31a950b1cb9e8e7cf074ba26ca9fa35.png",
+          "recipeId": "tempest-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "magnetic-accelerator",
+              "quantity": 1
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 3
+            },
+            {
+              "itemId": "exodus-modules",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 3,
+          "blueprintRequired": true,
+          "blueprintItemId": "tempest-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Tempest",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "tempest-ii",
+          "itemName": "Tempest II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/635fb24a64a6c8bba983b65755063c8b794a7309c34d674ffea45beb31d135d3.png",
+          "recipeId": "tempest-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Tempest",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "tempest-iii",
+          "itemName": "Tempest III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/f1230dbfc6a219bac543d90f2541cd4426aec299b41a88c3d125c5622c91b2e1.png",
+          "recipeId": "tempest-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 3
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Tempest",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "tempest-iv",
+          "itemName": "Tempest IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/a2650f0beb52259e3971e98c8845c3f82e8ecb5b0651b4060420ed7d2b74e47d.png",
+          "recipeId": "tempest-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 3
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Tempest",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "torrente",
+      "name": "Torrente",
+      "weaponType": "LMG",
+      "rarity": "rare",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "torrente-i",
+          "itemName": "Torrente I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/f7e3ca5bd3de28e12b6f23219076ade2887e09404ee1b3791fcf1c08fdda9e0b.png",
+          "recipeId": "torrente-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 3
+            },
+            {
+              "itemId": "steel-spring",
+              "quantity": 6
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 2,
+          "blueprintRequired": true,
+          "blueprintItemId": "torrente-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Torrente",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "torrente-ii",
+          "itemName": "Torrente II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/8c5ae63fd20e83064a4c58068bb1d9b1a3d857a1f96e9d0ddffe328cb67adda6.png",
+          "recipeId": "torrente-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Torrente",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "torrente-iii",
+          "itemName": "Torrente III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/c543b8737021baebb9b33d7546858ebb2d8d395b122ef9742048cc205d2ffaa0.png",
+          "recipeId": "torrente-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Torrente",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "torrente-iv",
+          "itemName": "Torrente IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/322a62f40f76d9ac4efa51f814fc9b845d07226a7318dcce4765891a0b039bcb.png",
+          "recipeId": "torrente-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Torrente",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "venator",
+      "name": "Venator",
+      "weaponType": "Pistol",
+      "rarity": "rare",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "venator-i",
+          "itemName": "Venator I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/096ed6dc7e583d2bdea0a27c04143716ca411a379a79b03e7a5b709618cbdc20.png",
+          "recipeId": "venator-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 3
+            },
+            {
+              "itemId": "magnet",
+              "quantity": 5
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 2,
+          "blueprintRequired": true,
+          "blueprintItemId": "venator-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Venator",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "venator-ii",
+          "itemName": "Venator II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/17b25c16c802873068cad5b26d77008671e533efdc0aaf4164abe73990c4396f.png",
+          "recipeId": "venator-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Venator",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "venator-iii",
+          "itemName": "Venator III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/dc2429ce5de24967256b9ff1a6a80d1e2a94daab064f1303e8a5a33e09b88924.png",
+          "recipeId": "venator-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Venator",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "venator-iv",
+          "itemName": "Venator IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/0dfbc8e5a079d248606701c96bf378a10638256c17f17a525ea6b152594548d3.png",
+          "recipeId": "venator-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "medium-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Venator",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    },
+    {
+      "id": "vulcano",
+      "name": "Vulcano",
+      "weaponType": "Shotgun",
+      "rarity": "epic",
+      "blueprintRequired": true,
+      "stages": [
+        {
+          "tier": 1,
+          "itemId": "vulcano-i",
+          "itemName": "Vulcano I",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/a166927f097577535968c08df9db2dda5b6142133afcf75cbb0d90af16b9a646.png",
+          "recipeId": "vulcano-i-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "magnetic-accelerator",
+              "quantity": 1
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 3
+            },
+            {
+              "itemId": "exodus-modules",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 3,
+          "blueprintRequired": true,
+          "blueprintItemId": "vulcano-blueprint",
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Vulcano",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 2,
+          "itemId": "vulcano-ii",
+          "itemName": "Vulcano II",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/2d7e072ec7707646ef937b2525decf7546960f0173ded94e1a31defe424f098a.png",
+          "recipeId": "vulcano-ii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 1
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 2
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Vulcano",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 3,
+          "itemId": "vulcano-iii",
+          "itemName": "Vulcano III",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/22e7c8063b7d935075a3d5a698ae0e4145da330da08cf68449b3d7661c1a922f.png",
+          "recipeId": "vulcano-iii-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 1
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Vulcano",
+            "raidtheory": null
+          }
+        },
+        {
+          "tier": 4,
+          "itemId": "vulcano-iv",
+          "itemName": "Vulcano IV",
+          "iconUrl": "https://static.metaforge.app/arc-raiders/preview/20260919/b8dea33b155d29e9821b3b7a62281f66d88cc4f72b643a1645087fc7b577fd8f.png",
+          "recipeId": "vulcano-iv-craft",
+          "outputQuantity": 1,
+          "ingredients": [
+            {
+              "itemId": "advanced-mechanical-components",
+              "quantity": 2
+            },
+            {
+              "itemId": "heavy-gun-parts",
+              "quantity": 3
+            }
+          ],
+          "workbenchId": "gunsmith",
+          "workbenchName": "Gunsmith",
+          "workbenchLevel": 1,
+          "blueprintRequired": false,
+          "blueprintItemId": null,
+          "source": "wiki",
+          "sourceRefs": {
+            "metaforge": null,
+            "wiki": "Vulcano",
+            "raidtheory": null
+          }
+        }
+      ],
+      "stageCoverage": {
+        "expected": 4,
+        "withRecipes": 4,
+        "missingTiers": []
+      }
+    }
+  ]
+}

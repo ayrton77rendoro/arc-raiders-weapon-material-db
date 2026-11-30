@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151b">
+  <meta name="description" content="ARC Raidersの武器クラフト・強化素材を段階別に確認し、基礎素材まで分解する静的データベース。">
+  <title>ARC Raiders 武器素材データベース</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div>
+        <p class="eyebrow">武器クラフト・強化ガイド</p>
+        <h1>ARC Raiders 武器素材データベース</h1>
+        <p class="subtitle">武器の作成・強化から、下位素材まで必要数を計算</p>
+      </div>
+      <div class="snapshot" id="snapshot">データを読み込み中</div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel selection-panel" aria-labelledby="selection-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-index">01 / 武器選択</p>
+          <h2 id="selection-title">武器を選択</h2>
+        </div>
+        <span class="count-pill" id="weapon-count">—</span>
+      </div>
+      <div class="filters">
+        <label>レアリティ
+          <select id="rarity-filter"><option value="">すべて</option></select>
+        </label>
+        <label class="weapon-select">対象武器
+          <select id="weapon-select" aria-label="対象武器"></select>
+        </label>
+      </div>
+    </section>
+
+    <section class="panel weapon-panel" aria-labelledby="weapon-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-index">02 / 武器情報</p>
+          <h2 id="weapon-title">武器情報</h2>
+        </div>
+      </div>
+      <div id="weapon-details" class="weapon-details empty-state">武器を選ぶと情報が表示されます。</div>
+    </section>
+
+    <section class="panel stages-panel" aria-labelledby="stages-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-index">03 / 段階別素材</p>
+          <h2 id="stages-title">段階別の必要素材</h2>
+        </div>
+      </div>
+      <div id="stage-list" class="stage-list empty-state">武器を選ぶと工程が表示されます。</div>
+    </section>
+
+    <section class="panel totals-panel" aria-labelledby="totals-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-index">04 / 累計計算</p>
+          <h2 id="totals-title">累計素材を計算</h2>
+        </div>
+        <button id="csv-button" class="button button-primary" type="button" disabled>CSVを書き出す</button>
+      </div>
+      <div class="level-controls">
+        <label>現在の状態
+          <select id="start-level" disabled></select>
+        </label>
+        <span class="level-arrow" aria-hidden="true">→</span>
+        <label>目標レベル
+          <select id="target-level" disabled></select>
+        </label>
+        <p id="level-hint" class="field-hint">開始状態と目標レベルを選択できます。</p>
+      </div>
+      <div class="totals-grid">
+        <div class="result-block">
+          <div class="result-heading"><h3>累計の直接素材</h3><span>工程レシピの合算</span></div>
+          <div id="direct-total" class="result-body empty-state">武器を選ぶと集計します。</div>
+        </div>
+        <div class="result-block">
+          <div class="result-heading"><h3>基礎素材換算</h3><span>中間素材をすべて作成</span></div>
+          <div id="base-total" class="result-body empty-state">中間素材のレシピがある項目だけ分解します。</div>
+        </div>
+      </div>
+      <div class="breakdown-block">
+        <div class="result-heading"><h3>素材レシピを展開</h3><span>クリックで下位素材を表示</span></div>
+        <div id="material-breakdown" class="result-body empty-state">必要な素材を選択するとレシピが表示されます。</div>
+      </div>
+      <p class="data-warning">レシピのない素材は、クラフト不可と断定せず「このデータにレシピ記録なし」として分解を止めます。増幅システムの素材は通常のI〜IV強化とは別扱いです。</p>
+    </section>
+
+    <footer class="page-footer">
+      <span>固定スナップショットデータ</span>
+      <a href="names.html">日本語名一覧・修正確認</a>
+      <a href="THIRD_PARTY_NOTICES.md">出典・ライセンス</a>
+      <a href="https://metaforge.app/arc-raiders" target="_blank" rel="noopener noreferrer">アイコン出典: MetaForge</a>
+      <span>固定データ・外部APIなし</span>
+    </footer>
+  </main>
+
+  <noscript><p class="noscript">このデータベースを使うにはJavaScriptを有効にしてください。</p></noscript>
+</body>
+</html>
